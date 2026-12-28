@@ -1,8 +1,4 @@
-import cvAsset from "@/assets/hassan-nasser-cv.pdf.asset.json";
-import photoAsset from "@/assets/hassan-nasser.jpg.asset.json";
-import ischoolAsset from "@/assets/ischool-certificate.jpg.asset.json";
-import itiAsset from "@/assets/iti-certificate.jpg.asset.json";
-import routeAsset from "@/assets/route-certificate.jpg.asset.json";
+
 
 /** All site content, taken from Hassan's CV and certificates. */
 export const profile = {
@@ -12,8 +8,8 @@ export const profile = {
   email: "hassanmsr03@gmail.com",
   linkedin: "https://www.linkedin.com/in/hassan-nasser-5aab34332/",
   github: "https://github.com/HassanNasser21",
-  cvUrl: cvAsset.url,
-  photoUrl: photoAsset.url,
+  cvUrl: "/Hassan_Nasser_CV_Flutter_Junior.pdf",
+  photoUrl: "/image_profile.jpg",
 };
 
 export const navLinks = [
@@ -164,7 +160,7 @@ export const certificates = [
     date: "17 Sep 2025",
     summary:
       "4-month intensive program on building real-world apps with Flutter and Dart — OOP, Firebase, REST APIs, MVVM, Clean Architecture, Provider and BLoC.",
-    image: routeAsset.url,
+    image: "/route_cert.jpeg",
     portrait: false,
   },
   {
@@ -173,7 +169,7 @@ export const certificates = [
     date: "14 Jul – 14 Aug 2024",
     summary:
       "120-hour summer course: flowcharts and pseudocode, programming in C, object-oriented programming in C++, and data structures and algorithms.",
-    image: itiAsset.url,
+    image: "/photo_iti.jpg",
     portrait: true,
   },
   {
@@ -182,7 +178,7 @@ export const certificates = [
     date: "14 Nov 2026",
     summary:
       "Awarded for completing the 2026 intake as a tutor, contributing to raising the next generation of tech leaders.",
-    image: ischoolAsset.url,
+    image: "/iSchool_cert.jpeg",
     portrait: false,
   },
 ] as const;
