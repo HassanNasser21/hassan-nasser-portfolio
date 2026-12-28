@@ -28,3 +28,8 @@ use the editor.
   own key and store it in Secrets.
 - **Secrets.** Lovable manages them. Do not put secret values in the repo.
 <!-- LOVABLE:END -->
+
+## Project rules
+
+- All portfolio copy and links live in `src/lib/portfolio-data.ts`; section components in `src/components/portfolio/` only render it. Why: content stays editable in one place and must match the CV.
+- The site is dark-only: palette tokens are set once on `:root` in `src/styles.css`, with no `.dark` block. Why: a single brand look.
